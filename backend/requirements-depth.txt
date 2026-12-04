@@ -1,0 +1,7 @@
+# Optional: monocular depth (single-image depth and 3D relief). CPU build of torch is enough; CUDA is used automatically if present.
+torch==2.15.0     # CPU wheel: --extra-index-url https://download.pytorch.org/whl/cpu
+transformers==5.25.1
+huggingface_hub==2.5.0
+numpy
+opencv-python-headless
+spandrel==0.4.2          # loader for the optional Real-ESRGAN detail restoration

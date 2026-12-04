@@ -1,0 +1,2 @@
+# Optional: automatic Kaggle GPU executor (EXECUTOR=kaggle) and provisioning scripts
+kaggle==2.2.5

@@ -1,0 +1,41 @@
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# local state, datasets, weights and run outputs (never committed)
+data/*
+!data/demo/
+data/demo/*
+!data/demo/iui3-redsea/
+data/demo/iui3-redsea/*
+!data/demo/iui3-redsea/manifest.json
+models/
+runs/
+storage/
+third_party/
+checkpoints/
+outputs/
+*.db
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.ply
+*.splat
+*.mp4
+*.zip
+
+# credentials
+.kaggle/
+kaggle.json
+access_token

@@ -1,0 +1,1525 @@
+{
+ "scene": {
+  "id": "iui3-redsea",
+  "name": "IUI3-RedSea (SeaThru-NeRF)",
+  "n_images": 29,
+  "image_size": [
+   1370,
+   913
+  ],
+  "source": "SeaThru-NeRF dataset (images_wb), Red Sea; research use, not redistributed",
+  "held_out": [
+   "MTN_5898",
+   "MTN_5903",
+   "MTN_5908",
+   "MTN_5931"
+  ],
+  "main_experiment": "E3"
+ },
+ "built": "2026-12-04 16:00:17",
+ "items": [
+  {
+   "stem": "MTN_5894",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "22545cf9f59ab4c26c15b0acaffd1fce81221138f31bc75cf30689c12191bcdd",
+   "enhanced_sha256": "2f6fe3165b60b4680ff5c2ff53a8e79fca1c32de5d77d29b54726a4bfac3ed2a",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.8887,
+     "uciqe": 0.3666,
+     "sharpness": 1053.21
+    },
+    "after": {
+     "uiqm": 3.0069,
+     "uciqe": 0.3809,
+     "sharpness": 1008.263
+    },
+    "mean_abs_change": 0.0811
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.996703351933801,
+    "mean_abs_diff_normalized": 0.023220492526888847,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5895",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "ae57382ae53a61c5a406f93d00b202a2ecca213e32288beb7f8bdebf0ad5d229",
+   "enhanced_sha256": "d1765640e7aec96a66a0de6295f94d2685f25bdad00546084c12fa52115496d9",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.8089,
+     "uciqe": 0.3699,
+     "sharpness": 823.256
+    },
+    "after": {
+     "uiqm": 2.9208,
+     "uciqe": 0.3693,
+     "sharpness": 788.749
+    },
+    "mean_abs_change": 0.0907
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9963532011891074,
+    "mean_abs_diff_normalized": 0.014162548817694187,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5896",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "c3adca02b21228aa464ed1f3d42a5966f25a0223ca78593c86d6acc4f6779006",
+   "enhanced_sha256": "d28abe95d0ee120526eb6baf41e770e57131f5cb17164f864121df7b7670fcd3",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.6993,
+     "uciqe": 0.372,
+     "sharpness": 513.655
+    },
+    "after": {
+     "uiqm": 2.8034,
+     "uciqe": 0.35,
+     "sharpness": 487.831
+    },
+    "mean_abs_change": 0.1138
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9894912476754277,
+    "mean_abs_diff_normalized": 0.024438556283712387,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5898",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "157e9c26b647b1d1a9f104f26f67a95bc13b1d244d1442cbbecd7f206189ef3f",
+   "enhanced_sha256": "31f4fe982576492613ea2841058b396ca2d4ce2ff84e2990d6300d3d04b922fb",
+   "held_out_in_3d": true,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.1448,
+     "uciqe": 0.3323,
+     "sharpness": 198.142
+    },
+    "after": {
+     "uiqm": 2.1626,
+     "uciqe": 0.2725,
+     "sharpness": 176.356
+    },
+    "mean_abs_change": 0.2373
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.7913774655864145,
+    "mean_abs_diff_normalized": 0.0570608489215374,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5899",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "e8188c20d3a474b503cdc148edb83b0523ddbd101cb1e437aff62054bfb316a6",
+   "enhanced_sha256": "c11a1be5b1abf48c72f9f2f981d6c5268c11188f82ccbec8e4c9a199806bd354",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.3419,
+     "uciqe": 0.3383,
+     "sharpness": 256.541
+    },
+    "after": {
+     "uiqm": 2.3616,
+     "uciqe": 0.2924,
+     "sharpness": 236.292
+    },
+    "mean_abs_change": 0.2011
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9069218675666602,
+    "mean_abs_diff_normalized": 0.035589952021837234,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5900",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "59115d775b809ecb58256edd61930b0f1073d2e36ae8fc3b6590ce1bd6c2a3cc",
+   "enhanced_sha256": "5be6a4f89f564eeced0c2cb7067cca66c38049dd4b62d5ccd06ea6409ad70749",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.4255,
+     "uciqe": 0.335,
+     "sharpness": 373.232
+    },
+    "after": {
+     "uiqm": 2.4514,
+     "uciqe": 0.2995,
+     "sharpness": 333.751
+    },
+    "mean_abs_change": 0.1873
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.940478306178124,
+    "mean_abs_diff_normalized": 0.0365145318210125,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5901",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "a51f626ce8ffbf0e605b01a3795c4d2441df28ec2b1dc1002b781d8f95dce63e",
+   "enhanced_sha256": "3082eab8181f4ae18e9ec1ca17f4bb0f094987a9a42e7f5257da6674294d93f7",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.3498,
+     "uciqe": 0.3441,
+     "sharpness": 268.564
+    },
+    "after": {
+     "uiqm": 2.4085,
+     "uciqe": 0.2997,
+     "sharpness": 244.258
+    },
+    "mean_abs_change": 0.1948
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9260660896510147,
+    "mean_abs_diff_normalized": 0.03871968388557434,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5902",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "cbe911b523f4ce9279c20c55607c4e6fcd7582fa42b7d4ec08b52b7278a8be18",
+   "enhanced_sha256": "dcd22cc6ae9fae65e8f3c7272fbffb698aed975ccff983f49a026851a6b04b06",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.4752,
+     "uciqe": 0.3471,
+     "sharpness": 373.821
+    },
+    "after": {
+     "uiqm": 2.5271,
+     "uciqe": 0.3103,
+     "sharpness": 344.189
+    },
+    "mean_abs_change": 0.1748
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9604544191100812,
+    "mean_abs_diff_normalized": 0.04018832743167877,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5903",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "102bbd322ee71795616d5e1cd63f0dffb9fd0e076350bc7331a25cd9dc80ee73",
+   "enhanced_sha256": "a230b287223cf5f1aea05b0a55a8471538181ef2b11e14dec45f0c1fa0b187a9",
+   "held_out_in_3d": true,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.272,
+     "uciqe": 0.3495,
+     "sharpness": 273.913
+    },
+    "after": {
+     "uiqm": 2.2926,
+     "uciqe": 0.2856,
+     "sharpness": 242.156
+    },
+    "mean_abs_change": 0.2127
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.8593684989335637,
+    "mean_abs_diff_normalized": 0.059540435671806335,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5904",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "eea97f846b87d0b83bbe58c8b98fdddb052691eaa08f250a2b9d5b1e6a92882b",
+   "enhanced_sha256": "d30e1e6819030b5f3d7bc0dad58b17235f8e156905dd167f0c20176aa8d3e9d7",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.361,
+     "uciqe": 0.3413,
+     "sharpness": 247.783
+    },
+    "after": {
+     "uiqm": 2.4277,
+     "uciqe": 0.3051,
+     "sharpness": 225.107
+    },
+    "mean_abs_change": 0.2008
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9220997218997584,
+    "mean_abs_diff_normalized": 0.04583805054426193,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5905",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "9f7efc2adeefafa0929c09bc4209dbe62b99be1cb553468b9c5f79c4e5ce9b17",
+   "enhanced_sha256": "a4c3d1c9bf3977706013e269689d82d3063b07a3643373f30c3275e667fa9fbb",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.2515,
+     "uciqe": 0.3472,
+     "sharpness": 230.135
+    },
+    "after": {
+     "uiqm": 2.3142,
+     "uciqe": 0.2935,
+     "sharpness": 208.562
+    },
+    "mean_abs_change": 0.2167
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.8255430728690025,
+    "mean_abs_diff_normalized": 0.0628729984164238,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5906",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "3fe082c07c1494440aeefc2f7dabc1d94e13e99ddbe41b73d298cd55f1ca9c22",
+   "enhanced_sha256": "43b333d182e255584f92ee677dc005ed832988f595426963390b8057a61e697b",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.0408,
+     "uciqe": 0.3275,
+     "sharpness": 150.006
+    },
+    "after": {
+     "uiqm": 2.0738,
+     "uciqe": 0.2564,
+     "sharpness": 133.668
+    },
+    "mean_abs_change": 0.247
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.6972862110267682,
+    "mean_abs_diff_normalized": 0.07228560745716095,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5907",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "1c0babed3c5c29edfe32752a8124b4f9090bca3217ee50bedec6f311f46d3617",
+   "enhanced_sha256": "f7f5907c19a4725a220e66c7c3b2fd2ad358df515121c378429c8b0ebf391ce1",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.1818,
+     "uciqe": 0.3291,
+     "sharpness": 195.358
+    },
+    "after": {
+     "uiqm": 2.1925,
+     "uciqe": 0.2699,
+     "sharpness": 173.822
+    },
+    "mean_abs_change": 0.2317
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.8051310371085897,
+    "mean_abs_diff_normalized": 0.061313893646001816,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5908",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "bffe2d032bd76095be8ce2af3746a85abaaf83559ce151f2f1220da5d631699c",
+   "enhanced_sha256": "fa88b4dbb97bcf38647cd0ecfebb35bc13bf4eb99bfc132f91f75d398c87f1ed",
+   "held_out_in_3d": true,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.3729,
+     "uciqe": 0.3301,
+     "sharpness": 333.748
+    },
+    "after": {
+     "uiqm": 2.4069,
+     "uciqe": 0.2929,
+     "sharpness": 291.665
+    },
+    "mean_abs_change": 0.1884
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9307434955268796,
+    "mean_abs_diff_normalized": 0.05083969980478287,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5909",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "200a3453a8b267cdc1052c83684e84237352c7cde45a56bf3a390bfc0f3b4680",
+   "enhanced_sha256": "c3d32d23caa7e7d62f59ac4f5f1802c81f023c95ac7f78eebe35d0bf4e1450de",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.5258,
+     "uciqe": 0.3512,
+     "sharpness": 284.401
+    },
+    "after": {
+     "uiqm": 2.572,
+     "uciqe": 0.3147,
+     "sharpness": 271.007
+    },
+    "mean_abs_change": 0.144
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9714997389277765,
+    "mean_abs_diff_normalized": 0.028998512774705887,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5910",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "b7ded667d9f1557da788fa92f755e2a9e3cc28a00fb87b3b56e58c76d22ac083",
+   "enhanced_sha256": "5c972776cb7d17b207339858b57e751d4a1675ee74adbb3a9e597347fa76e610",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.8397,
+     "uciqe": 0.3428,
+     "sharpness": 637.924
+    },
+    "after": {
+     "uiqm": 2.9674,
+     "uciqe": 0.3742,
+     "sharpness": 618.906
+    },
+    "mean_abs_change": 0.078
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9966042503929486,
+    "mean_abs_diff_normalized": 0.02573537640273571,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5911",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "4d08d7596a194b005b936940d14af2691905c9d5d3ed37dc4c7510f96d44d8d1",
+   "enhanced_sha256": "868df5eebb3b5975fa523c77ac2bd5d5d3810ad8d636fc4087a0d9de13473b0a",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.7943,
+     "uciqe": 0.3485,
+     "sharpness": 664.577
+    },
+    "after": {
+     "uiqm": 2.9237,
+     "uciqe": 0.3648,
+     "sharpness": 638.761
+    },
+    "mean_abs_change": 0.0781
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9938558968208285,
+    "mean_abs_diff_normalized": 0.027620892971754074,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5912",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "e73a860fc45a7f821b9e53cd91ba32b2ad906a9f1d25b51c0ed6f70bf2863fba",
+   "enhanced_sha256": "209b70c46af6a1f808f6eee4b7a0c6e557aa4b23a0ea4dc8c674659d980c0c1f",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.934,
+     "uciqe": 0.3278,
+     "sharpness": 794.897
+    },
+    "after": {
+     "uiqm": 3.0779,
+     "uciqe": 0.4053,
+     "sharpness": 781.591
+    },
+    "mean_abs_change": 0.0767
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.998739873214861,
+    "mean_abs_diff_normalized": 0.006708651781082153,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5913",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "58e1852a42f68602eacfb2c9b2e883657917ce3c59d71458e8664204e3f37e22",
+   "enhanced_sha256": "876ac81f28b697e78dd68ae901c21cfc87d019a5c5f0993be5a5b5f865da1521",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.9552,
+     "uciqe": 0.3287,
+     "sharpness": 833.524
+    },
+    "after": {
+     "uiqm": 3.0812,
+     "uciqe": 0.4027,
+     "sharpness": 819.122
+    },
+    "mean_abs_change": 0.0737
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9987465124255932,
+    "mean_abs_diff_normalized": 0.009609987027943134,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5914",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "caa28133ce2def65143205d75bd6028426f9c4bbbfff495ea0aa06bc1a6bea76",
+   "enhanced_sha256": "26147da5d90d4aef86cfe9f025e52b3e80c7ea3f1b8122971abd452fe5145356",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.5419,
+     "uciqe": 0.3639,
+     "sharpness": 398.977
+    },
+    "after": {
+     "uiqm": 2.6234,
+     "uciqe": 0.3199,
+     "sharpness": 376.068
+    },
+    "mean_abs_change": 0.1213
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9736890493289417,
+    "mean_abs_diff_normalized": 0.030939286574721336,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5915",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "38d33ea3308ba2f185a794cefaf12fb94e311cf7b20e5b5d7924b788ed48002f",
+   "enhanced_sha256": "13ae45cc9d2678ac2b7eedfa273faccc00d503ab382d197a268ea65e1b0417b3",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.714,
+     "uciqe": 0.3505,
+     "sharpness": 591.33
+    },
+    "after": {
+     "uiqm": 2.8676,
+     "uciqe": 0.3712,
+     "sharpness": 577.318
+    },
+    "mean_abs_change": 0.0656
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9903564175612078,
+    "mean_abs_diff_normalized": 0.025171523913741112,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5916",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "f65a79c89bda19c648ac13472d11690ba8d1c775e253787fd9098f13fa5e10bd",
+   "enhanced_sha256": "6d975214f887a6aa3302ef392b63e8249a3dc1609c1a3ae0a93a1010c1d1ce31",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.6,
+     "uciqe": 0.363,
+     "sharpness": 513.285
+    },
+    "after": {
+     "uiqm": 2.6919,
+     "uciqe": 0.334,
+     "sharpness": 485.722
+    },
+    "mean_abs_change": 0.101
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9783502837122703,
+    "mean_abs_diff_normalized": 0.03147266060113907,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5917",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "c28bbde643b1a51d9b6b07eb116f94bf8c7c05992112dba3b1da7d459b39fd5a",
+   "enhanced_sha256": "37e5d393027741f357c57f4e3d90a7bac982af3e0b8461e8c7997236d8aa9b24",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.6209,
+     "uciqe": 0.3527,
+     "sharpness": 614.895
+    },
+    "after": {
+     "uiqm": 2.711,
+     "uciqe": 0.3467,
+     "sharpness": 588.132
+    },
+    "mean_abs_change": 0.0797
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9903225406673555,
+    "mean_abs_diff_normalized": 0.020233048126101494,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5927",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "bc21b896b5f5ecc3e9ac2c2bd52d0d2bb01506b7942aad619c18cd5f29967f29",
+   "enhanced_sha256": "0e117f7cbe94a79bc0c5c6d4b8cb163957ffaadd6ba644d6ab7795918f70f70e",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.6585,
+     "uciqe": 0.3371,
+     "sharpness": 547.453
+    },
+    "after": {
+     "uiqm": 2.7553,
+     "uciqe": 0.3478,
+     "sharpness": 522.75
+    },
+    "mean_abs_change": 0.0702
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.991220187711704,
+    "mean_abs_diff_normalized": 0.0334400050342083,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5928",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "b4b3bfc372d859cf2e17783be51b55e549d62a59083e3114027a685e9be7423a",
+   "enhanced_sha256": "9d6cb23f95f8bb62b73ebd4dfd94ba16bfb738ed2fb44753e4f420f6741b7e90",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.5262,
+     "uciqe": 0.3359,
+     "sharpness": 364.312
+    },
+    "after": {
+     "uiqm": 2.5557,
+     "uciqe": 0.3166,
+     "sharpness": 344.975
+    },
+    "mean_abs_change": 0.1067
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.979537753559824,
+    "mean_abs_diff_normalized": 0.02899142913520336,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5929",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "3d8a850c95d46cf353a91fd999d56522823a0ae99a1a797dc18b2106028a5f97",
+   "enhanced_sha256": "eedf48dd1a50ae673bdee4a7b3696c60eaaff7833ffae3a770d2a7212dccbb7d",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.6064,
+     "uciqe": 0.3459,
+     "sharpness": 663.557
+    },
+    "after": {
+     "uiqm": 2.6801,
+     "uciqe": 0.345,
+     "sharpness": 612.571
+    },
+    "mean_abs_change": 0.0919
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.979516246924172,
+    "mean_abs_diff_normalized": 0.0334937684237957,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5930",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "1b9b6c164bb58afb628560fe62481ebf9e18314db0fa021f0f7362297bbce0a1",
+   "enhanced_sha256": "9f4b3efa7ea9d06e341504950377432b29e0770182fc9fcac7e3e50b7f972c11",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.3207,
+     "uciqe": 0.3587,
+     "sharpness": 477.791
+    },
+    "after": {
+     "uiqm": 2.3318,
+     "uciqe": 0.2859,
+     "sharpness": 396.207
+    },
+    "mean_abs_change": 0.1749
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9254145426015955,
+    "mean_abs_diff_normalized": 0.04881745204329491,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5931",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "2b97ebdd136661dc523f854b22bb246b1227d55e51dfe3650962a171b174acb7",
+   "enhanced_sha256": "cf0275d0904bc8167283de901f376bc6140329edc6a8de00bcad1ead71ac98af",
+   "held_out_in_3d": true,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.311,
+     "uciqe": 0.3524,
+     "sharpness": 400.629
+    },
+    "after": {
+     "uiqm": 2.3264,
+     "uciqe": 0.2847,
+     "sharpness": 339.493
+    },
+    "mean_abs_change": 0.1797
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9171210042894995,
+    "mean_abs_diff_normalized": 0.04350432753562927,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  },
+  {
+   "stem": "MTN_5933",
+   "size": [
+    1370,
+    913
+   ],
+   "original_sha256": "6d040ee79fb12aa12603dbe02522f44ffd6b3cd91ffcc956d2229ab790799a8f",
+   "enhanced_sha256": "f970482046fcbcc3f46c3b55c155fc555af905c926d97e3b3404fb39bc32d4c4",
+   "held_out_in_3d": false,
+   "proxy": {
+    "kind": "no_reference_proxy",
+    "compared_at_size": [
+     1370,
+     913
+    ],
+    "before": {
+     "uiqm": 2.7193,
+     "uciqe": 0.3281,
+     "sharpness": 810.803
+    },
+    "after": {
+     "uiqm": 2.7928,
+     "uciqe": 0.3557,
+     "sharpness": 746.61
+    },
+    "mean_abs_change": 0.0783
+   },
+   "depth_agreement": {
+    "kind": "proxy_agreement_not_accuracy",
+    "spearman_rho": 0.9952284065026428,
+    "mean_abs_diff_normalized": 0.019061964005231857,
+    "note": "Agreement between the depth predicted from the original and from the enhanced image. Not an accuracy metric."
+   }
+  }
+ ],
+ "colmap": {
+  "kind": "image",
+  "params": {
+   "fps": 2.0,
+   "max_frames": 120,
+   "blur_rel": 0.6,
+   "min_sharpness": 5.0,
+   "dedupe_diff": 3.0,
+   "camera_model": "SIMPLE_RADIAL",
+   "single_camera": "auto",
+   "matcher": "auto",
+   "sequential_overlap": 10,
+   "max_image_size": 1600,
+   "max_num_features": 8192,
+   "timeout_min": 90,
+   "min_registered": 20,
+   "min_reg_rate": 0.8,
+   "max_reproj_px": 1.5,
+   "min_points": 1000,
+   "min_track_len": 3.0
+  },
+  "matcher": "exhaustive",
+  "single_camera": true,
+  "colmap": "COLMAP 4.2.1 (Commit bd1fcf6 on 2026-09-29 without GPU support, boost hash maps)",
+  "colmap_gpu": false,
+  "versions": {},
+  "stats": {
+   "images_input": 29,
+   "images_registered": 29,
+   "registration_rate": 1.0,
+   "points3d": 22780,
+   "mean_reprojection_error_px": 0.3083,
+   "median_reprojection_error_px": 0.2461,
+   "mean_track_length": 6.976,
+   "median_track_length": 5.0,
+   "observations": 158907,
+   "points_per_image_min": 2918,
+   "points_per_image_median": 5530,
+   "models_found": 2
+  },
+  "readiness": {
+   "level": "ready",
+   "checks": [
+    {
+     "check": "registered images",
+     "value": 29,
+     "rule": ">= 20",
+     "passed": true
+    },
+    {
+     "check": "registration rate",
+     "value": 1.0,
+     "rule": ">= 0.8",
+     "passed": true
+    },
+    {
+     "check": "mean reprojection error (px)",
+     "value": 0.3083,
+     "rule": "<= 1.5",
+     "passed": true
+    },
+    {
+     "check": "sparse points",
+     "value": 22780,
+     "rule": ">= 1000",
+     "passed": true
+    },
+    {
+     "check": "mean track length",
+     "value": 6.976,
+     "rule": ">= 3.0",
+     "passed": true
+    }
+   ],
+   "reasons": []
+  },
+  "unregistered": [],
+  "rejected_inputs": [],
+  "frame_extraction": null,
+  "timings": {
+   "prepare_s": 3.8,
+   "features_s": 51.2,
+   "matching_s": 219.3,
+   "mapping_s": 76.9,
+   "total_s": 359.6
+  },
+  "cameras": [
+   {
+    "camera_id": 1,
+    "model": "SIMPLE_RADIAL",
+    "width": 1370,
+    "height": 913,
+    "params": [
+     1520.0321604555932,
+     685.0,
+     456.5,
+     -0.04259093670088119
+    ]
+   }
+  ],
+  "model_analyzer_tail": "ncremental_pipeline.cc:88] Retriangulation and Global bundle adjustment\nI20261203 12:05:14.736802  5316 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment\nI20261203 12:05:16.794487  5316 incremental_pipeline.cc:826] Keeping successful reconstruction\nI20261203 12:05:16.926390  5316 timer.cc:90] Elapsed time: 1.270 [minutes]\n\n$ D:\\capstone\\tools\\colmap\\bin\\colmap.exe model_converter --input_path runs\\sfm_seathru\\work\\sparse\\0 --output_path runs\\sfm_seathru\\work\\txt_0 --output_type TXT\n\n$ D:\\capstone\\tools\\colmap\\bin\\colmap.exe model_converter --input_path runs\\sfm_seathru\\work\\sparse\\1 --output_path runs\\sfm_seathru\\work\\txt_1 --output_type TXT\n\n$ D:\\capstone\\tools\\colmap\\bin\\colmap.exe model_analyzer --path runs\\sfm_seathru\\work\\sparse\\1\nI20261203 12:05:20.166707 10760 model.cc:434] Rigs: 1\nI20261203 12:05:20.168662 10760 model.cc:435] Cameras: 1\nI20261203 12:05:20.168692 10760 model.cc:436] Frames: 29\nI20261203 12:05:20.168705 10760 model.cc:437] Registered frames: 29\nI20261203 12:05:20.168720 10760 model.cc:439] Images: 29\nI20261203 12:05:20.168733 10760 model.cc:440] Registered images: 29\nI20261203 12:05:20.168746 10760 model.cc:442] Points: 22780\nI20261203 12:05:20.168758 10760 model.cc:443] Observations: 158907\nI20261203 12:05:20.168796 10760 model.cc:445] Mean track length: 6.975724\nI20261203 12:05:20.168830 10760 model.cc:447] Mean observations per image: 5479.551724\nI20261203 12:05:20.168850 10760 model.cc:450] Mean reprojection error: 0.308330px\n"
+ },
+ "experiments": {
+  "E2": {
+   "id": "E2",
+   "label": "Enhanced images + NeRF (Nerfacto)",
+   "method": "nerfacto",
+   "preset": "smoke",
+   "iterations": 2000,
+   "downscale": 2,
+   "is_smoke": true,
+   "seed": 42,
+   "held_out": [
+    "MTN_5898",
+    "MTN_5903",
+    "MTN_5908",
+    "MTN_5931"
+   ],
+   "n_eval_views": 4,
+   "train_seconds": 146.1,
+   "metrics_mean": {
+    "own_gt": {
+     "psnr": 18.5501222218846,
+     "ssim": 0.840428963303566,
+     "lpips": 0.2642013132572174
+    },
+    "original_gt": {
+     "psnr": 17.074592311471072,
+     "ssim": 0.8495109677314758,
+     "lpips": 0.3263968527317047
+    }
+   },
+   "per_image": [
+    {
+     "name": "MTN_5898.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 15.499048956988286,
+      "ssim": 0.8159460425376892,
+      "lpips": 0.31519749760627747
+     },
+     "original_gt": {
+      "psnr": 17.31874462990641,
+      "ssim": 0.8560594916343689,
+      "lpips": 0.30718544125556946
+     }
+    },
+    {
+     "name": "MTN_5903.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 17.8947991095985,
+      "ssim": 0.849910318851471,
+      "lpips": 0.2622573971748352
+     },
+     "original_gt": {
+      "psnr": 17.039918957261662,
+      "ssim": 0.8608019948005676,
+      "lpips": 0.3072851598262787
+     }
+    },
+    {
+     "name": "MTN_5908.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 20.95220784435945,
+      "ssim": 0.8620069622993469,
+      "lpips": 0.2107258141040802
+     },
+     "original_gt": {
+      "psnr": 16.60571602970235,
+      "ssim": 0.8457033038139343,
+      "lpips": 0.32803022861480713
+     }
+    },
+    {
+     "name": "MTN_5931.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 19.854432976592165,
+      "ssim": 0.8338525295257568,
+      "lpips": 0.26862454414367676
+     },
+     "original_gt": {
+      "psnr": 17.33398962901387,
+      "ssim": 0.8354790806770325,
+      "lpips": 0.3630865812301636
+     }
+    }
+   ],
+   "metrics_note": "own_gt = held-out images of the training dataset (enhanced for E2/E4). original_gt = original photos; use original_gt to compare raw vs enhanced runs. Held-out views were never used for training.",
+   "export": null,
+   "export_error": "COLMAP exited with code 1",
+   "enhanced_set": {
+    "source": "DiffWater UIEB checkpoint, aligned to original resolution (colour/tone residual), generated before the 2026-12 audit",
+    "preprocessing": "legacy (official ColorChannelCompensation three_c was NOT applied)"
+   },
+   "colmap_sha256": {
+    "cameras.txt": "421379900e8b19d520796cc52826884a1be8f3ae71d43f788761c87f4bc015dc",
+    "frames.txt": "6252e86b17b95dd8636a7fd7a66ba63173b72f4b25dd4e0373adebd3342711e5",
+    "images.txt": "972249087ddc00646a6a30f07601cfed7bb92792426f0822fcc5296b11460005",
+    "points3D.txt": "0eca3b8b0e6877d2d542cde1b98f1551569c8fe1227e77b2f3197d798d9b359d",
+    "rigs.txt": "51bd24b3caa3088006f2a0f925304a2d452c7d2f7fe381c7bfb00a0c9e85a674"
+   },
+   "checkpoint_sha256": null
+  },
+  "E3": {
+   "id": "E3",
+   "label": "Raw images + 3D Gaussian Splatting (Splatfacto)",
+   "method": "splatfacto",
+   "preset": "smoke",
+   "iterations": 2000,
+   "downscale": 2,
+   "is_smoke": true,
+   "seed": 42,
+   "held_out": [
+    "MTN_5898",
+    "MTN_5903",
+    "MTN_5908",
+    "MTN_5931"
+   ],
+   "n_eval_views": 4,
+   "train_seconds": 63.3,
+   "metrics_mean": {
+    "own_gt": {
+     "psnr": 24.014775649315073,
+     "ssim": 0.7537450641393661,
+     "lpips": 0.3053014501929283
+    },
+    "original_gt": {
+     "psnr": 23.923354689748198,
+     "ssim": 0.747377410531044,
+     "lpips": 0.3238852396607399
+    }
+   },
+   "per_image": [
+    {
+     "name": "MTN_5898.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 23.3434564700632,
+      "ssim": 0.7891919016838074,
+      "lpips": 0.2760376036167145
+     },
+     "original_gt": {
+      "psnr": 23.2951945769322,
+      "ssim": 0.7840256690979004,
+      "lpips": 0.29372966289520264
+     }
+    },
+    {
+     "name": "MTN_5903.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 23.975201507773285,
+      "ssim": 0.7615160942077637,
+      "lpips": 0.28283631801605225
+     },
+     "original_gt": {
+      "psnr": 23.896589826370125,
+      "ssim": 0.7554566264152527,
+      "lpips": 0.30107682943344116
+     }
+    },
+    {
+     "name": "MTN_5908.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 23.744944150057968,
+      "ssim": 0.7206929326057434,
+      "lpips": 0.3119639754295349
+     },
+     "original_gt": {
+      "psnr": 23.645633200810494,
+      "ssim": 0.7140766978263855,
+      "lpips": 0.3314988911151886
+     }
+    },
+    {
+     "name": "MTN_5931.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 24.995500469365833,
+      "ssim": 0.7435793280601501,
+      "lpips": 0.3503679037094116
+     },
+     "original_gt": {
+      "psnr": 24.856001154879976,
+      "ssim": 0.7359506487846375,
+      "lpips": 0.3692355751991272
+     }
+    }
+   ],
+   "metrics_note": "own_gt = held-out images of the training dataset (enhanced for E2/E4). original_gt = original photos; use original_gt to compare raw vs enhanced runs. Held-out views were never used for training.",
+   "export": "splat",
+   "export_error": null,
+   "enhanced_set": null,
+   "colmap_sha256": {
+    "cameras.txt": "421379900e8b19d520796cc52826884a1be8f3ae71d43f788761c87f4bc015dc",
+    "frames.txt": "6252e86b17b95dd8636a7fd7a66ba63173b72f4b25dd4e0373adebd3342711e5",
+    "images.txt": "972249087ddc00646a6a30f07601cfed7bb92792426f0822fcc5296b11460005",
+    "points3D.txt": "0eca3b8b0e6877d2d542cde1b98f1551569c8fe1227e77b2f3197d798d9b359d",
+    "rigs.txt": "51bd24b3caa3088006f2a0f925304a2d452c7d2f7fe381c7bfb00a0c9e85a674"
+   },
+   "checkpoint_sha256": null
+  },
+  "E4": {
+   "id": "E4",
+   "label": "Enhanced images + 3D Gaussian Splatting (Splatfacto)",
+   "method": "splatfacto",
+   "preset": "smoke",
+   "iterations": 2000,
+   "downscale": 2,
+   "is_smoke": true,
+   "seed": 42,
+   "held_out": [
+    "MTN_5898",
+    "MTN_5903",
+    "MTN_5908",
+    "MTN_5931"
+   ],
+   "n_eval_views": 4,
+   "train_seconds": 63.8,
+   "metrics_mean": {
+    "own_gt": {
+     "psnr": 21.40275457267799,
+     "ssim": 0.701605960726738,
+     "lpips": 0.33628110587596893
+    },
+    "original_gt": {
+     "psnr": 13.618008267917856,
+     "ssim": 0.6509146094322205,
+     "lpips": 0.5393063426017761
+    }
+   },
+   "per_image": [
+    {
+     "name": "MTN_5898.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 20.905258489722907,
+      "ssim": 0.7342655062675476,
+      "lpips": 0.3341163396835327
+     },
+     "original_gt": {
+      "psnr": 13.019487797517485,
+      "ssim": 0.6761438250541687,
+      "lpips": 0.5466557145118713
+     }
+    },
+    {
+     "name": "MTN_5903.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 22.211213125459246,
+      "ssim": 0.7092083096504211,
+      "lpips": 0.31428781151771545
+     },
+     "original_gt": {
+      "psnr": 13.224588108296793,
+      "ssim": 0.6558004021644592,
+      "lpips": 0.5252732634544373
+     }
+    },
+    {
+     "name": "MTN_5908.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 21.018091393429668,
+      "ssim": 0.6763410568237305,
+      "lpips": 0.3190518617630005
+     },
+     "original_gt": {
+      "psnr": 13.788680401749176,
+      "ssim": 0.6208056807518005,
+      "lpips": 0.5416938066482544
+     }
+    },
+    {
+     "name": "MTN_5931.png",
+     "render_size": [
+      685,
+      456
+     ],
+     "own_gt": {
+      "psnr": 21.476455282100137,
+      "ssim": 0.6866089701652527,
+      "lpips": 0.3776684105396271
+     },
+     "original_gt": {
+      "psnr": 14.439276764107973,
+      "ssim": 0.6509085297584534,
+      "lpips": 0.5436025857925415
+     }
+    }
+   ],
+   "metrics_note": "own_gt = held-out images of the training dataset (enhanced for E2/E4). original_gt = original photos; use original_gt to compare raw vs enhanced runs. Held-out views were never used for training.",
+   "export": "splat",
+   "export_error": null,
+   "enhanced_set": {
+    "source": "DiffWater UIEB checkpoint, aligned to original resolution (colour/tone residual), generated before the 2026-12 audit",
+    "preprocessing": "legacy (official ColorChannelCompensation three_c was NOT applied)"
+   },
+   "colmap_sha256": {
+    "cameras.txt": "421379900e8b19d520796cc52826884a1be8f3ae71d43f788761c87f4bc015dc",
+    "frames.txt": "6252e86b17b95dd8636a7fd7a66ba63173b72f4b25dd4e0373adebd3342711e5",
+    "images.txt": "972249087ddc00646a6a30f07601cfed7bb92792426f0822fcc5296b11460005",
+    "points3D.txt": "0eca3b8b0e6877d2d542cde1b98f1551569c8fe1227e77b2f3197d798d9b359d",
+    "rigs.txt": "51bd24b3caa3088006f2a0f925304a2d452c7d2f7fe381c7bfb00a0c9e85a674"
+   },
+   "checkpoint_sha256": null
+  },
+  "E1": {
+   "id": "E1",
+   "label": "Raw images + NeRF (Nerfacto)",
+   "status": "trained earlier on a GPU; held-out evaluation and exports were not stored (recovery pending) -> no numbers are shown",
+   "metrics_mean": null
+  }
+ },
+ "sfm_compare": null,
+ "restoration_benchmark": {
+  "kind": "synthetic_degradation_full_reference",
+  "n_cases": 32,
+  "arms": {
+   "input": {
+    "psnr": 17.1579,
+    "ssim": 0.588,
+    "lpips": 0.2896,
+    "uiqm": 2.4928,
+    "uciqe": 0.3223,
+    "sharpness": 1916.5396
+   },
+   "three_c": {
+    "psnr": 14.3803,
+    "ssim": 0.5574,
+    "lpips": 0.3586,
+    "uiqm": 3.2315,
+    "uciqe": 0.2808,
+    "sharpness": 2037.9393
+   },
+   "detail": {
+    "psnr": 16.8681,
+    "ssim": 0.5776,
+    "lpips": 0.2596,
+    "uiqm": 2.4684,
+    "uciqe": 0.3351,
+    "sharpness": 2611.7025
+   }
+  },
+  "note": "Clean photos degraded SYNTHETICALLY (reference = the clean photo). CPU arms only: DiffWater arms need a GPU and are not measured yet."
+ },
+ "depth": {
+  "model": "depth-anything-v2-small",
+  "kind": "relative_inverse_depth",
+  "note": "Relative inverse depth (disparity-like: brighter/warmer = nearer). Per-image scale and shift are unknown, so values are NOT metres and are not comparable between images without a reference.",
+  "seconds": 175.8,
+  "has": true
+ },
+ "choice": {
+  "main": "E3",
+  "why": [
+   "Only completed run with checkpoint, held-out evaluation, renders AND a Gaussian-splat export (viewer-ready) trained on the raw photos.",
+   "Highest held-out PSNR against the ORIGINAL photos (E3 23.9 dB vs E2 17.1 dB vs E4 13.6 dB); raw-trained renders are directly comparable with the originals.",
+   "E4 (enhanced + 3DGS) is shown beside it: its numbers against the original photos are depressed mostly by the colour shift of the enhancement (see the colour-corrected column), so it is not a like-for-like quality loss.",
+   "E2 has no point-cloud export (COLMAP export failed) and E1 has no stored evaluation: they are listed, not used as the main scene."
+  ]
+ },
+ "caveats": [
+  "Experiments are SMOKE budgets (2,000 iterations, half-resolution): pipeline validation, not final research results.",
+  "Only 4 held-out views per experiment: differences between E-runs are descriptive, not statistically established.",
+  "The enhanced image set used for E2/E4 was generated without the official DiffWater three_c preprocessing (legacy).",
+  "Depth is relative (no metres) and has no ground truth here: no accuracy number is claimed.",
+  "Every output shown in demo mode is PRECOMPUTED from these stored runs; uploads outside this scene are not reconstructed in this build."
+ ],
+ "large_files": {
+  "recon/E3_splat.ply": {
+   "size": 21701096,
+   "sha256": "103d4445d6efa9e669b461ffff37be6e5fc6d56ecf303bc2e193e17d17d7387b"
+  },
+  "recon/E4_splat.ply": {
+   "size": 20485896,
+   "sha256": "f65bf88eb1f75d2947bd1e295cee582e732a111cb604015d3f7c377173b65e1c"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "steps": 2000,
+  "bench": false,
+  "s_per_step": 0.09,
+  "seed": 0,
+  "input": "data/samples/input.jpg",
+  "model_load_s": 2.81,
+  "inference_s": 179.15,
+  "peak_rss_mb": 1717,
+  "ckpt": "I860000_E607_gen.pth"
+}

@@ -1,0 +1,19 @@
+# API server (no torch: GPU work runs in the separate worker). Versions verified by the test suite on Python 3.11.
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+pydantic-settings==2.16.3
+PyJWT==2.15.1
+argon2-cffi==25.1.0
+python-multipart==0.0.34
+httpx==0.29.0
+pillow==13.0.0
+email-validator==2.4.0
+# production extras (declared, not exercised by the local test suite):
+psycopg[binary]>=3.2      # PostgreSQL
+boto3>=1.35               # S3-compatible object storage (AWS S3 / Cloudflare R2 / MinIO / B2)
+opencv-python-headless  # only for SFM_EXECUTOR=local (frame extraction) and depth
+numpy
+scipy                   # research metrics (UIQM) in worker/enhance_eval.py
+scikit-image            # UCIQE/SSIM/consistency in worker/
+opentelemetry-api==1.45.3   # 1.46.x breaks fastapi 0.165's optional telemetry hook (get_logger signature)
