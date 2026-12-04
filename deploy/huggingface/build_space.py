@@ -42,7 +42,7 @@ torch
 title: AquaRecon AI API
 emoji: 🌊
 colorFrom: blue
-colorTo: cyan
+colorTo: indigo
 sdk: gradio
 sdk_version: 5.29.0
 python_version: "3.12"

@@ -1,0 +1,71 @@
+{
+ "pipeline": "adaptive_classical_cpu",
+ "model": null,
+ "analysis": {
+  "red_loss": 0.8826,
+  "cast": "green",
+  "luminance_mean": 0.4131,
+  "luminance_median": 0.3801,
+  "contrast_range": 0.4538,
+  "dark_channel_mean": 0.2627,
+  "noise_sigma_est": 0.8895,
+  "sharpness": 73.1804,
+  "dark_fraction": 0.0,
+  "saturated_fraction": 0.0,
+  "channel_means_rgb": [
+   0.0708,
+   0.6031,
+   0.3178
+  ]
+ },
+ "steps": [
+  {
+   "step": "red_compensation",
+   "alpha": 0.794
+  },
+  {
+   "step": "white_balance",
+   "gains": [
+    1.328,
+    0.743,
+    1.163
+   ]
+  },
+  {
+   "step": "dehaze_udcp",
+   "omega": 0.423,
+   "airlight": [
+    0.487,
+    0.618,
+    0.684
+   ]
+  },
+  {
+   "step": "gamma",
+   "gamma": 0.768
+  },
+  {
+   "step": "stretch",
+   "low": 0.218,
+   "high": 0.889
+  },
+  {
+   "step": "clahe",
+   "clip": 1.93,
+   "blend": 0.54,
+   "tiles": 6
+  },
+  {
+   "step": "unsharp",
+   "amount": 1.1,
+   "sigma": 1.2,
+   "threshold": 1.5
+  }
+ ],
+ "size": [
+  960,
+  620
+ ],
+ "photo": "Autowrack.JPG, Achim R. Schloeffel, CC BY-SA 3.0, Wikimedia Commons",
+ "source": "https://commons.wikimedia.org/wiki/File:Autowrack.JPG"
+}

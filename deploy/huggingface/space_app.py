@@ -17,19 +17,27 @@ if len(os.environ.get("SECRET_KEY", "")) < 32:
 (ROOT / "storage").mkdir(exist_ok=True)
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "backend"))   # backend first: the package `app` lives in backend/app
 
-try:
-    import spaces
-
-    @spaces.GPU
-    def _zero_gpu_startup_check():
-        return None
-except Exception:
-    pass
-
 try:                                  # fetch the pinned Depth Anything V2 Small revision once (cached by the HF hub)
     sys.path.insert(0, str(ROOT / "scripts")); import setup_models; setup_models.depth()
 except Exception as e:
     print("depth model setup failed (depth/3D will report an error):", repr(e)[:200], flush=True)
 
+import gradio as gr
 import uvicorn
-uvicorn.run("app.main:app", host="0.0.0.0", port=int(os.environ.get("PORT", "7860")), proxy_headers=True, forwarded_allow_ips="*")
+import spaces
+from app.main import app as api_app            # the AquaRecon FastAPI application (backend/app/main.py)
+
+
+@spaces.GPU
+def _zero_gpu_startup_check():
+    """Never used for work. ZeroGPU only starts a Space that registers a GPU function through a Gradio UI."""
+    return "AquaRecon AI API is running (CPU). See /healthz and /docs."
+
+
+with gr.Blocks(title="AquaRecon AI API") as demo:
+    gr.Markdown("**AquaRecon AI API** - this Space hosts the backend of https://aquarecon-ai.vercel.app. Jobs run on the container CPU; no GPU is used.")
+    out = gr.Textbox(label="status", interactive=False)
+    gr.Button("Check").click(_zero_gpu_startup_check, None, out)
+
+app = gr.mount_gradio_app(api_app, demo, path="/ui")
+uvicorn.run(app, host="0.0.0.0", port=7860, proxy_headers=True, forwarded_allow_ips="*")

@@ -38,11 +38,11 @@ export default function Home() {
 
           <figure className="animate-rise [animation-delay:150ms]">
             <div className="glass p-3">
-              <CompareSlider before="/demo/input_256.png" after="/demo/enhanced_256.png" beforeLabel="Input" afterLabel="DiffWater" />
+              <CompareSlider before="/demo/example_input.jpg" after="/demo/example_enhanced.jpg" beforeLabel="Original" afterLabel="Enhanced" />
             </div>
             <figcaption className="mt-3 text-xs leading-relaxed text-slate-400">
-              <span className="mr-2 rounded-full border border-amber-300/40 bg-amber-300/10 px-2 py-0.5 font-semibold text-amber-200">Recorded demo</span>
-              A real DiffWater run (NVIDIA T4, 2000 steps, 179 s) from our development notebook — not a live result. The source photo is already fairly clear, so the change is mild. Photo: “Coral Reef at Palmyra Atoll National Wildlife Refuge”, U.S. Fish &amp; Wildlife Service – Pacific Region (Jim Maragos), <a className="text-cyan-300 underline" href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noreferrer">CC BY 2.0</a>; resized to 256×256 and enhanced.
+              <span className="mr-2 rounded-full border border-emerald-300/40 bg-emerald-300/10 px-2 py-0.5 font-semibold text-emerald-200">Real pipeline output</span>
+              Output of the adaptive CPU enhancement pipeline (no neural network) on a heavily green-cast photo, resized to 960 px. Upload your own photo on the Enhancement page to get the same treatment. Photo: “Autowrack.JPG”, Achim R. Schloeffel, <a className="underline hover:text-white" href="https://commons.wikimedia.org/wiki/File:Autowrack.JPG" target="_blank" rel="noreferrer">CC BY-SA 3.0</a>, Wikimedia Commons.
             </figcaption>
           </figure>
         </Page>
