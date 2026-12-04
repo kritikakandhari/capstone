@@ -39,3 +39,6 @@ outputs/
 .kaggle/
 kaggle.json
 access_token
+.vercel
+
+.vercel

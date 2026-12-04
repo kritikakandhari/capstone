@@ -4,6 +4,8 @@
 
 A web application and research pipeline for underwater imagery: upload a degraded underwater photo and get an automatically enhanced version, a relative depth map and a tiltable single-image 3D relief. For the research question behind the project, the repository also contains a multi-view pipeline (COLMAP, Nerfstudio Nerfacto and Splatfacto, optional DiffWater diffusion enhancement) and the stored results of four controlled experiments.
 
+**Live demo:** https://aquarecon-ai.vercel.app (front end on Vercel) with the API at https://kritikakandhari19-aquarecon-ai.hf.space (free Hugging Face Space, CPU; it sleeps when idle and its storage is ephemeral, so accounts and results reset on restart; the first request after sleep can take a minute or more).
+
 ![Enhancement result with before/after slider](assets/enhance-result.png)
 
 ![Single-image 3D relief, tilted](assets/relief-3d.png)
@@ -75,7 +77,7 @@ backend/.venv/Scripts/python -m pytest -q backend/tests      # run from the repo
 Tests that need the optional sample reconstruction, GPU or COLMAP skip themselves when those are absent.
 
 ## Deployment
-Front end on Vercel (Hobby), API on a free Hugging Face Docker Space; GPU research work stays off the public deployment. Steps, limits and the reasons Render's free tier is not used: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+Front end on Vercel (Hobby), API on a free Hugging Face Space (Gradio SDK used as a CPU host for the FastAPI backend); GPU research work stays off the public deployment. Steps, limits and the reasons Render's free tier is not used: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Research methodology and verified results
 Four experiments on one real multi-view scene (SeaThru-NeRF *IUI3-Red Sea*, 29 images; held-out: every 8th image): E1 raw + Nerfacto, E2 enhanced + Nerfacto, E3 raw + Splatfacto, E4 enhanced + Splatfacto, identical seed (42), split and budget. Enhanced images come from DiffWater (aligned to the original resolution; produced without the official `three_c` colour preprocessing).
