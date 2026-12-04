@@ -21,7 +21,7 @@ Four pathways exist and are kept clearly separate:
 | **1. Automatic CPU enhancement** (default) | one photo | server CPU, seconds | works in the hosted and local app |
 | **2. Single-image depth + 3D relief** | one photo | CPU (Depth Anything V2 Small) | works in the hosted and local app |
 | **3. Diffusion enhancement (DiffWater)** - research | one photo | GPU (own machine or Kaggle) | optional; not hosted; reported from stored runs |
-| **4. Multi-view reconstruction (COLMAP -> Nerfacto / Splatfacto)** - research | many overlapping photos | COLMAP on CPU locally; training needs a GPU | optional; not hosted; stored experiment results are shown |
+| **4. Multi-view reconstruction** | many overlapping photos (3-40 hosted) | COLMAP SfM on CPU (pycolmap): works in the hosted and local app; Nerfacto / Splatfacto training needs a GPU | camera poses + sparse 3D point cloud are live; NeRF/3DGS training is research-only and not hosted (stored experiment results are shown) |
 
 1. **Automatic CPU enhancement** is an adaptive *classical* image-processing pipeline (`worker/classical.py`), **not** a neural network and **not** DiffWater: it measures each image (colour cast, red-channel loss, haze, brightness, noise) and applies trimmed gray-world white balance, red-channel compensation, dark-channel dehazing with a guided filter, a tint guard, gamma / percentile stretch, CLAHE on luminance, chroma limiting, highlight desaturation, unsharp masking and (only if noisy) non-local-means denoising. It cannot recover detail that is not in the photo (no deblurring). Optional Real-ESRGAN detail restoration is available for images up to 0.5 MP.
 2. **Depth and 3D relief**: Depth Anything V2 Small gives *relative* inverse depth. The enhanced photo is draped over a mesh displaced by the smoothed depth and shown in an interactive WebGL viewer (limited orbit); a point cloud `.ply` can be downloaded. Geometry is 2.5D: relative scale, an *assumed* 60 degree field of view, no hidden sides. It is **not** NeRF or Gaussian Splatting and a single photo cannot produce those.
@@ -46,11 +46,11 @@ More detail: [docs/ARCHITECTURE_DIAGRAMS.md](docs/ARCHITECTURE_DIAGRAMS.md), [do
 React, Vite, Tailwind CSS, WebGL, FastAPI, SQLAlchemy, PyTorch, Transformers (Depth Anything V2), OpenCV, scikit-image, COLMAP, Nerfstudio, gsplat, DiffWater, Real-ESRGAN.
 
 ## Local setup
-Prerequisites: Python 3.11 (3.12+ is not supported by the pinned ML stack), Node.js 18+, about 4 GB free disk, 8 GB RAM. No GPU is needed for pathways 1 and 2.
+Prerequisites: Python 3.11 (the pinned stack is tested on 3.11; the hosted Space runs 3.12), Node.js 18+, about 4 GB free disk, 8 GB RAM. No GPU is needed for pathways 1, 2 and the COLMAP step of 4.
 
 ```bash
 python -m venv backend/.venv
-backend/.venv/Scripts/python -m pip install -r backend/requirements.txt -r backend/requirements-depth.txt   # Linux/macOS: backend/.venv/bin/python
+backend/.venv/Scripts/python -m pip install -r backend/requirements.txt -r backend/requirements-depth.txt -r backend/requirements-sfm.txt   # Linux/macOS: backend/.venv/bin/python
 backend/.venv/Scripts/python scripts/setup_models.py            # Depth Anything V2 Small (~100 MB), checksum recorded in models/MANIFEST.json
 cd frontend && npm ci && cd ..
 backend/.venv/Scripts/python run_local.py --open                # API on :8000 + web on :5173

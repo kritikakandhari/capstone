@@ -46,7 +46,18 @@ def find_colmap():
             return str(c)
         if c and shutil.which(str(c)):
             return shutil.which(str(c))
+    try:                                    # no COLMAP executable: use the official pycolmap bindings through worker/colmap_cli.py (CPU only)
+        import importlib.util
+        if importlib.util.find_spec("pycolmap"):
+            return "pycolmap"
+    except Exception:
+        pass
     return None
+
+
+def colmap_cmd(binary):
+    """Command prefix for `binary` (a path, or the 'pycolmap' sentinel)."""
+    return [sys.executable, str(Path(__file__).resolve().with_name("colmap_cli.py"))] if binary == "pycolmap" else [binary]
 
 
 def colmap_info(binary=None):
@@ -54,7 +65,7 @@ def colmap_info(binary=None):
     if not binary:
         return dict(available=False, message="COLMAP binary not found (set COLMAP_BIN or install colmap).")
     try:
-        out = subprocess.run([binary, "help"], capture_output=True, text=True, timeout=30).stdout.splitlines()[0]
+        out = subprocess.run([*colmap_cmd(binary), "help"], capture_output=True, text=True, timeout=30).stdout.splitlines()[0]
     except Exception as e:
         return dict(available=False, message=f"COLMAP failed to start: {e}")
     return dict(available=True, binary=binary, version=out.strip(), gpu="without GPU" not in out)
@@ -401,7 +412,7 @@ def run_sfm(zip_path, work, params, progress, cancelled, versions=None):
         if db.exists():
             db.unlink()
         gpu = "1" if info["gpu"] and prm.get("use_gpu", True) else "0"
-        C = info["binary"]
+        C = colmap_cmd(info["binary"])
 
         # 2. features
         progress("features", 10, "Extracting SIFT features")
@@ -410,7 +421,7 @@ def run_sfm(zip_path, work, params, progress, cancelled, versions=None):
             m = re.search(r"Processed file \[(\d+)/(\d+)\]", l)
             if m:
                 progress("features", 10 + 28 * int(m.group(1)) / max(1, int(m.group(2))), f"Features {m.group(1)}/{m.group(2)}")
-        run_colmap([C, "feature_extractor", "--database_path", db, "--image_path", images,
+        run_colmap([*C, "feature_extractor", "--database_path", db, "--image_path", images,
                     "--ImageReader.camera_model", prm["camera_model"], "--ImageReader.single_camera", "1" if single else "0",
                     "--FeatureExtraction.use_gpu", gpu, "--FeatureExtraction.max_image_size", prm["max_image_size"],
                     "--SiftExtraction.max_num_features", prm["max_num_features"]], logf, cancelled, to, on_feat)
@@ -419,7 +430,7 @@ def run_sfm(zip_path, work, params, progress, cancelled, versions=None):
         # 3. matching
         progress("matching", 40, f"Matching ({matcher})")
         t0 = time.time()
-        cmd = [C, "exhaustive_matcher" if matcher == "exhaustive" else "sequential_matcher", "--database_path", db,
+        cmd = [*C, "exhaustive_matcher" if matcher == "exhaustive" else "sequential_matcher", "--database_path", db,
                "--FeatureMatching.use_gpu", gpu]
         if matcher == "sequential":
             cmd += ["--SequentialMatching.overlap", prm["sequential_overlap"]]
@@ -434,10 +445,10 @@ def run_sfm(zip_path, work, params, progress, cancelled, versions=None):
         progress("mapping", 60, "Incremental mapping (poses + sparse points)")
         t0 = time.time()
         def on_map(l):
-            m = re.search(r"Registering image #\d+ \((\d+)\)", l)
+            m = re.search(r"Registering image #\d+ \((?:num_reg_frames=)?(\d+)\)", l)
             if m:
                 progress("mapping", 60 + 30 * min(1.0, int(m.group(1)) / n_in), f"Registered {m.group(1)}/{n_in} images")
-        run_colmap([C, "mapper", "--database_path", db, "--image_path", images, "--output_path", sparse], logf, cancelled, to, on_map)
+        run_colmap([*C, "mapper", "--database_path", db, "--image_path", images, "--output_path", sparse], logf, cancelled, to, on_map)
         timings["mapping_s"] = round(time.time() - t0, 1)
 
         # 5. pick the best model, export, analyse
@@ -449,7 +460,7 @@ def run_sfm(zip_path, work, params, progress, cancelled, versions=None):
         for m in models:
             tx = work / f"txt_{m.name}"
             tx.mkdir(exist_ok=True)
-            run_colmap([C, "model_converter", "--input_path", m, "--output_path", tx, "--output_type", "TXT"], logf, cancelled, 120)
+            run_colmap([*C, "model_converter", "--input_path", m, "--output_path", tx, "--output_type", "TXT"], logf, cancelled, 120)
             n = len([l for l in (tx / "images.txt").read_text().splitlines() if l and not l.startswith("#")]) // 2
             if n > best_n:
                 best, best_n, best_tx = m, n, tx
@@ -459,7 +470,7 @@ def run_sfm(zip_path, work, params, progress, cancelled, versions=None):
         stats = model_stats(imgs, pts, n_in)
         stats["models_found"] = len(models)
         ready = assess(stats, prm)
-        run_colmap([C, "model_analyzer", "--path", best], logf, cancelled, 120)
+        run_colmap([*C, "model_analyzer", "--path", best], logf, cancelled, 120)
         art = work / "artifacts"
         art.mkdir(exist_ok=True)
         write_ply(art / "points3D.ply", pts)

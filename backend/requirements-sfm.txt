@@ -1,0 +1,3 @@
+# Optional: multi-view camera poses (COLMAP SfM) without installing the COLMAP executable. Same version as the COLMAP 4.2.1 release; CPU only.
+# worker/sfm.py falls back to it through worker/colmap_cli.py when no `colmap` binary is found.
+pycolmap==4.2.1

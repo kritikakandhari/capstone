@@ -36,6 +36,8 @@ opencv-python-headless
 transformers>=4.45
 huggingface_hub
 torch
+pycolmap==4.2.1
+opentelemetry-api==1.45.3
 """
 (out / "requirements.txt").write_text(reqs, encoding="utf-8")
 (out / "README.md").write_text(f"""---

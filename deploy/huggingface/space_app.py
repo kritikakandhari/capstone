@@ -7,7 +7,9 @@ ROOT = Path(__file__).resolve().parent
 os.environ.setdefault("APP_ENV", "production")
 os.environ.setdefault("ALLOW_EPHEMERAL_STORAGE", "true")
 os.environ.setdefault("TRUST_PROXY", "true")
-os.environ.setdefault("EXECUTOR", "none"); os.environ.setdefault("TRAIN_EXECUTOR", "none"); os.environ.setdefault("SFM_EXECUTOR", "none")
+os.environ.setdefault("EXECUTOR", "none"); os.environ.setdefault("TRAIN_EXECUTOR", "none")
+os.environ.setdefault("SFM_EXECUTOR", "local")      # multi-view camera poses with pycolmap (CPU); training stays disabled
+os.environ.setdefault("MAX_RECON_IMAGES", "40"); os.environ.setdefault("MAX_RECON_UPLOAD_MB", "120")
 os.environ.setdefault("DATABASE_URL", f"sqlite:///{ROOT / 'storage/aquarecon.db'}")
 os.environ.setdefault("LOCAL_STORAGE_DIR", str(ROOT / "storage/files"))
 os.environ.setdefault("MAX_IMAGES_PER_BATCH", "4")

@@ -95,3 +95,15 @@ def test_silent_subprocess_cancels(tmp_path):
     with pytest.raises(sfm.SfmCancelled):
         _silent(tmp_path, cancelled=lambda: time.time() - t > 1)
     assert time.time() - t < 10
+
+
+
+def test_pycolmap_shim_is_used_when_no_colmap_binary(monkeypatch):
+    pycolmap = pytest.importorskip("pycolmap")
+    from worker import sfm
+    monkeypatch.delenv("COLMAP_BIN", raising=False)
+    monkeypatch.setattr(sfm.shutil, "which", lambda *_a, **_k: None)
+    monkeypatch.setattr(sfm, "ROOT", sfm.ROOT / "nonexistent")
+    assert sfm.find_colmap() == "pycolmap"
+    info = sfm.colmap_info()
+    assert info["available"] and info["gpu"] is False and pycolmap.__version__ in info["version"]
