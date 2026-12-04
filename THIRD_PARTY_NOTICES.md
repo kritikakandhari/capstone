@@ -10,7 +10,7 @@ Nothing below is redistributed in this repository; models and datasets are downl
 | COLMAP | Structure-from-motion camera poses | BSD-3-Clause | https://colmap.github.io |
 | Nerfstudio (Nerfacto, Splatfacto) / gsplat | NeRF and 3D Gaussian Splatting experiments (GPU) | Apache-2.0 | https://docs.nerf.studio |
 | UIEB benchmark | DiffWater training data (not used or shipped here) | Non-commercial research use, no redistribution | https://li-chongyi.github.io/proj_benchmark.html |
-| SeaThru-NeRF IUI3-Red Sea scene | Source of the multi-view research scene | Research dataset; **not redistributed here** | https://sea-thru-nerf.github.io |
+| SeaThru-NeRF IUI3-Red Sea scene (Levy et al., CVPR 2023) | Source of the multi-view research scene | The authors state no licence. **Not in this GitHub repository.** A copy of the scene (photos, derived renders, depth maps, 3D files) is hosted only on the public Hugging Face Space, with attribution, at the repository owner's responsibility; it will be removed on request | https://sea-thru-nerf.github.io |
 | React, Vite, Tailwind CSS, FastAPI, SQLAlchemy, PyTorch, Transformers, OpenCV | Application stack | MIT / BSD / Apache-2.0 | see package manifests |
 
-Redistribution of dataset-derived images, renders and splats is deliberately avoided until the dataset terms are checked.
+The UIEB benchmark is not used or shipped. Dataset-derived scene files are kept out of the GitHub repository (see the SeaThru-NeRF row above).

@@ -91,7 +91,7 @@ Four experiments on one real multi-view scene (SeaThru-NeRF *IUI3-Red Sea*, 29 i
 
 **How to read this honestly:** these are *smoke* budgets (2,000 iterations, half resolution), one scene and only 4 held-out views, so differences are descriptive and no significance is claimed. E4's low score against the original photos is mostly the enhancement's colour shift, not necessarily worse geometry. The numbers are read from stored run artifacts (`data/demo/iui3-redsea/manifest.json`); the application never displays a number that is not backed by a stored artifact and shows "not available" otherwise. No ground-truth depth exists for this scene, so no depth accuracy is claimed.
 
-The scene images, renders and splat/point-cloud files are **not** in this repository (dataset terms). Rebuild the optional sample page with `backend/scripts/build_demo_assets.py` from your own run artifacts; without them the application shows the metrics but no images/3D for that scene.
+The scene images, renders and splat/point-cloud files are **not** in this GitHub repository (the dataset authors state no licence). The live Space hosts a copy with attribution so the research viewer works online; to run it locally, rebuild the sample with `backend/scripts/build_demo_assets.py` from your own run artifacts. Without them the application shows the stored metrics but no images/3D for that scene.
 
 ## Known limitations
 - The CPU pipeline is classical image processing: it improves colour, contrast and visibility but cannot deblur or invent detail; strongly blue scenes can come out slightly indigo, and a single heavy yellow cast is only mildly corrected.

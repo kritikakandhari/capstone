@@ -7,7 +7,7 @@
    1370,
    913
   ],
-  "source": "SeaThru-NeRF dataset (images_wb), Red Sea; research use, not redistributed",
+  "source": "SeaThru-NeRF real-world dataset (Levy et al., CVPR 2023), IUI3-Red Sea scene (images_wb). The dataset authors state no licence; the scene copy on the hosted Space is shown for research and education with attribution.",
   "held_out": [
    "MTN_5898",
    "MTN_5903",
@@ -1510,7 +1510,7 @@
   "Only 4 held-out views per experiment: differences between E-runs are descriptive, not statistically established.",
   "The enhanced image set used for E2/E4 was generated without the official DiffWater three_c preprocessing (legacy).",
   "Depth is relative (no metres) and has no ground truth here: no accuracy number is claimed.",
-  "Every output shown in demo mode is PRECOMPUTED from these stored runs; uploads outside this scene are not reconstructed in this build."
+  "Everything shown for this scene is PRECOMPUTED from stored runs. In the hosted deployment new uploads get COLMAP camera poses (CPU) but NeRF / 3D Gaussian Splatting training is not available (it needs a GPU)."
  ],
  "large_files": {
   "recon/E3_splat.ply": {
