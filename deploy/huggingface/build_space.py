@@ -10,7 +10,7 @@ out = Path(sys.argv[1]).resolve()
 origin = sys.argv[2] if len(sys.argv) > 2 else ""
 if out.exists() and any(out.iterdir()):
     sys.exit(f"{out} is not empty")
-for rel in ("backend/app", "backend/requirements.txt", "backend/requirements-depth.txt", "worker", "scripts/setup_models.py"):
+for rel in ("backend/app", "backend/requirements.txt", "backend/requirements-depth.txt", "worker", "scripts/setup_models.py", "data/demo/iui3-redsea/manifest.json"):
     s, d = root / rel, out / rel
     d.parent.mkdir(parents=True, exist_ok=True)
     if s.is_dir():

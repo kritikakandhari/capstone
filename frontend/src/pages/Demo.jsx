@@ -28,10 +28,22 @@ const TABS = [['enh', 'Enhancement'], ['depth', 'Depth'], ['3d', '3D reconstruct
 export default function Demo() {
   const [d, setD] = useState(null), [err, setErr] = useState(''), [stem, setStem] = useState(''), [tab, setTab] = useState('enh'), [rep, setRep] = useState(null)
   useEffect(() => { api('/api/demo').then((x) => { setD(x); if (x.available) setStem((x.items.find((i) => i.held_out_in_3d) || x.items[0]).stem) }).catch((e) => setErr(e.message)) }, [])
-  useEffect(() => { if (tab === 'rep' && !rep) api('/api/demo/report').then(setRep).catch((e) => setErr(e.message)) }, [tab, rep])
+  useEffect(() => { if (!rep && (tab === 'rep' || (d && d.available && !d.assets_present))) api('/api/demo/report').then(setRep).catch((e) => setErr(e.message)) }, [tab, rep, d])
   if (err) return <Page><PageHeader eyebrow="Demo" title="Demo scene">{err}</PageHeader></Page>
   if (!d) return <Page><p className="text-slate-400">Loading…</p></Page>
   if (!d.available) return <Page><PageHeader eyebrow="Demo" title="Demo scene not built">{d.message}</PageHeader></Page>
+  if (!d.assets_present) return (
+    <Page>
+      <PageHeader eyebrow="Research results" title={d.scene.name}>
+        Stored results of the four-way experiment (original/enhanced × NeRF/3D Gaussian Splatting) on this multi-view scene. Every number comes from a stored run artifact; nothing is recomputed.
+      </PageHeader>
+      <p className="mb-6 rounded-xl border border-amber-300/30 bg-amber-300/5 p-4 text-sm text-amber-100">
+        The scene photos, renders and 3D files are not published on this deployment because the dataset terms do not allow redistribution; only the stored metrics are shown.
+        To see the images and the interactive 3D scene, build the sample locally from your own run artifacts (see the README). Enhancement of your own photos is on the <Link to="/enhance" className="underline">Enhancement</Link> page.
+      </p>
+      {rep ? <Report rep={rep} d={d} E={d.experiments} /> : <p className="text-slate-400">Loading…</p>}
+    </Page>
+  )
   const it = d.items.find((i) => i.stem === stem) || d.items[0], E = d.experiments, main = d.choice.main
   return (
     <Page>

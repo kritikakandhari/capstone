@@ -7,7 +7,7 @@ from .config import get_settings
 from .security import rate_limit
 
 dm = APIRouter(prefix="/api/demo", dependencies=[Depends(rate_limit("api", "rl_api_per_min", 120))])
-NOT_BUILT = "Demo pack not built on this machine. Run: backend\\.venv\\Scripts\\python backend\\scripts\\build_demo_assets.py"
+NOT_BUILT = "The sample reconstruction is not installed on this server. Build it locally with backend/scripts/build_demo_assets.py (see the README)."
 
 
 @dm.get("")
@@ -15,7 +15,7 @@ def demo_info():
     m = demo.manifest()
     if not m:
         return dict(available=False, message=NOT_BUILT)
-    return dict(available=True, scene=m["scene"], built=m["built"], items=[dict(stem=i["stem"], size=i["size"], held_out_in_3d=i["held_out_in_3d"], proxy=i["proxy"], depth_agreement=i.get("depth_agreement")) for i in m["items"]],
+    return dict(available=True, assets_present=demo.assets_present(), scene=m["scene"], built=m["built"], items=[dict(stem=i["stem"], size=i["size"], held_out_in_3d=i["held_out_in_3d"], proxy=i["proxy"], depth_agreement=i.get("depth_agreement")) for i in m["items"]],
                 experiments={k: {a: b for a, b in v.items() if a not in ("per_image",)} for k, v in m["experiments"].items()}, choice=m["choice"], caveats=m["caveats"], depth=m["depth"],
                 colmap=m["colmap"].get("stats") or m["colmap"], assets=dict(splat_E3=demo.file_for("splat_E3") is not None, splat_E4=demo.file_for("splat_E4") is not None,
                                                                         points=demo.file_for("points") is not None, topdown=demo.file_for("topdown") is not None))

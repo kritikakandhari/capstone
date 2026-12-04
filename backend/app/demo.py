@@ -32,6 +32,11 @@ def available() -> bool:
     return manifest() is not None
 
 
+def assets_present() -> bool:
+    """Scene images / renders / 3D files are installed (they are not part of the repository: dataset terms). Without them only the stored metrics are served."""
+    return (pack_dir() / "images").exists()
+
+
 def item(stem):
     m = manifest()
     return next((i for i in (m or {}).get("items", []) if i["stem"] == stem), None) if re.fullmatch(r"[A-Za-z0-9_\-]{1,60}", stem or "") else None
